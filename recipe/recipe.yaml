@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.14.7"
+  version: "1.14.8"
 
 package:
   name: talosctl
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/siderolabs/talos/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e27a9541d19d6276c6beb82f7af9cf8638fd40105da04ea8dbbf15a707ad9a35
+  sha256: f825827fec827cc35b6b3ddb3d2b99dbaf3c735078c772b9497d40d6d825a695
 
 build:
   number: 0
